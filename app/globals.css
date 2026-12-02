@@ -490,6 +490,28 @@ h1 em {
   white-space:nowrap;
   transform:translate(-50%,-50%);
 }
+/* Slow orbit: the ring turns once a minute, each tag turns back so its text stays upright */
+@media (width>680px) and (prefers-reduced-motion:no-preference) {
+  .note-ring {
+    animation:note-orbit 60s linear infinite;
+  }
+  .note-ring .visual-note {
+    animation:note-upright 60s linear infinite;
+  }
+}
+@keyframes note-orbit {
+  to {
+    transform:rotate(360deg);
+  }
+}
+@keyframes note-upright {
+  from {
+    transform:translate(-50%,-50%) rotate(0deg);
+  }
+  to {
+    transform:translate(-50%,-50%) rotate(-360deg);
+  }
+}
 .note-explore {
   top:6.7%;
   left:75%;
