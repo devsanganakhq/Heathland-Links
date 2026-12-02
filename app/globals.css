@@ -444,6 +444,9 @@ h1 em {
 }
 .hero-visual {
   place-items:center;
+  justify-self:center;
+  width:100%;
+  max-width:600px;
   min-height:560px;
   display:grid;
 }
@@ -491,7 +494,7 @@ h1 em {
   transform:translate(-50%,-50%);
 }
 /* Slow orbit: the ring turns once a minute, each tag turns back so its text stays upright */
-@media (width>680px) and (prefers-reduced-motion:no-preference) {
+@media (width>=1360px) and (prefers-reduced-motion:no-preference) {
   .note-ring {
     animation:note-orbit 60s linear infinite;
   }
@@ -835,6 +838,7 @@ footer p {
   display:flex;
 }
 .footer-links a {
+  padding:4px 0;
   transition:color .16s var(--ease);
 }
 .footer-links a:hover {
@@ -854,6 +858,8 @@ footer p {
   font-size:inherit;
 }
 .footer-credit a {
+  padding:4px 0;
+  display:inline-block;
   color:var(--cream);
   font-weight:600;
   transition:color .16s var(--ease);
@@ -871,9 +877,14 @@ footer p {
     padding-top:150px;
   }
   .hero-visual {
-    width:min(650px,100%);
-    min-height:480px;
-    margin:0 auto;
+    aspect-ratio:1;
+    width:min(560px,86%);
+    min-height:0;
+    margin:64px auto 32px;
+  }
+  .note-remember {
+    top:93.3%;
+    left:25%;
   }
   .section-heading {
     grid-template-columns:1fr;
@@ -929,11 +940,7 @@ footer p {
     margin-top:48px;
   }
   .hero-visual {
-    min-height:370px;
-  }
-  .note-remember {
-    top:93.3%;
-    left:25%;
+    margin:48px auto 24px;
   }
   .manifesto,.experience,.clubs {
     padding:80px 20px;
