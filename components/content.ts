@@ -2,8 +2,9 @@
 
 export const CONTACT_EMAIL = "cameron@heathlandlinks.com";
 
-export const APP_STORE_URL = "https://apps.apple.com/gb/search?term=heathland%20links";
-export const PLAY_STORE_URL = "https://play.google.com/store/search?q=Heathland%20Links&c=apps";
+// Real store listings. These stay the same when the app is updated.
+export const APP_STORE_URL = "https://apps.apple.com/gb/app/heathland-links/id6806807118";
+export const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.heathlandlinks.app";
 
 export const heroProof = [
   { title: "One map", text: "Every course played and still to play" },
