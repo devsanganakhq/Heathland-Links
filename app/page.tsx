@@ -1,5 +1,6 @@
 import Image from "next/image";
 import SiteFooter from "@/components/SiteFooter";
+import { AppleIcon, GooglePlayIcon } from "@/components/StoreIcons";
 import {
   APP_STORE_URL,
   CLAIM_MAILTO,
@@ -144,12 +145,18 @@ export default function HomePage() {
         <p>Download Heathland Links free, mark your first course played and start your golf passport today.</p>
         <div className="store-buttons">
           <a href={APP_STORE_URL} target="_blank" rel="noreferrer" aria-label="Find Heathland Links on the Apple App Store">
-            <small>Download on the</small>
-            <strong>App Store</strong>
+            <AppleIcon />
+            <span className="store-text">
+              <small>Download on the</small>
+              <strong>App Store</strong>
+            </span>
           </a>
           <a href={PLAY_STORE_URL} target="_blank" rel="noreferrer" aria-label="Find Heathland Links on Google Play">
-            <small>Get it on</small>
-            <strong>Google Play</strong>
+            <GooglePlayIcon />
+            <span className="store-text">
+              <small>Get it on</small>
+              <strong>Google Play</strong>
+            </span>
           </a>
         </div>
         <span className="store-note">Free to join · iOS &amp; Android</span>

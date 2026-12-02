@@ -721,28 +721,46 @@ blockquote {
 }
 .store-buttons a {
   text-align:left;
-  background:var(--forest-deep);
-  border:1px solid var(--line);
-  border-radius:8px;
+  background:var(--cream);
+  color:var(--forest-deep);
+  border:1px solid var(--cream);
+  border-radius:12px;
+  align-items:center;
+  gap:12px;
   min-width:184px;
-  padding:12px 20px;
-  transition:border-color .16s var(--ease),transform .14s var(--ease);
-  display:grid;
+  height:56px;
+  padding:0 20px 0 16px;
+  transition:background-color .16s var(--ease),border-color .16s var(--ease),transform .14s var(--ease);
+  display:inline-flex;
 }
 .store-buttons a:hover {
-  border-color:var(--gold);
+  background:#fff;
+  border-color:#fff;
 }
 .store-buttons a:active {
   transform:scale(.98);
 }
+.store-icon {
+  fill:currentColor;
+  flex:none;
+  width:28px;
+  height:28px;
+}
+.store-text {
+  flex-direction:column;
+  line-height:1;
+  display:flex;
+}
 .store-buttons small {
-  color:var(--text-3);
+  opacity:.75;
   font-size:12px;
+  font-weight:500;
 }
 .store-buttons strong {
-  font-family:Georgia,serif;
-  font-size:21px;
-  font-weight:400;
+  letter-spacing:-.01em;
+  margin-top:4px;
+  font-size:18px;
+  font-weight:600;
 }
 .store-note {
   color:var(--text-3);
