@@ -23,7 +23,13 @@ export default function SiteFooter({ page }: { page: "home" | "privacy" }) {
           <a aria-current="page" href="/privacy-policy">Privacy</a>
         </div>
       )}
-      <small>© {new Date().getFullYear()} Heathland Links. All rights reserved.</small>
+      <div className="footer-bottom">
+        <small>© {new Date().getFullYear()} Heathland Links. All rights reserved.</small>
+        <small className="footer-credit">
+          Crafted with <span role="img" aria-label="love">💚</span> @{" "}
+          <a href="https://sanganakhq.com" target="_blank" rel="noopener">SanganakHQ</a>
+        </small>
+      </div>
     </footer>
   );
 }
