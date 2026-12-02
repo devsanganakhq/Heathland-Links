@@ -2,12 +2,15 @@
 
 export const CONTACT_EMAIL = "cameron@heathlandlinks.com";
 
+// Course count: 20,326 visible on production (anything-all.vercel.app) on 3 Dec 2026.
+// Change to "30,000+" once the newer import (30,795 on preview) is on production.
+
 // Real store listings. These stay the same when the app is updated.
 export const APP_STORE_URL = "https://apps.apple.com/gb/app/heathland-links/id6806807118";
 export const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.heathlandlinks.app";
 
 export const heroProof = [
-  { title: "One map", text: "Every course played and still to play" },
+  { title: "20,000+ courses", text: "Every one you have played and still to play" },
   { title: "Your passport", text: "Your whole golfing life in one profile" },
   { title: "Free to join", text: "Download and start in a minute" },
 ];
@@ -15,7 +18,7 @@ export const heroProof = [
 export const features = [
   {
     title: "Explore every course",
-    text: "Search a mapped directory of courses worldwide, from Open Championship venues to the hidden gem down the road. See what is nearby and where you have already played, in one view.",
+    text: "Search more than 20,000 mapped courses worldwide, from Open Championship venues to the hidden gem down the road. See what is nearby and where you have already played, in one view.",
   },
   {
     title: "Build your golf passport",

@@ -13,7 +13,6 @@ export default function SiteFooter({ page }: { page: "home" | "privacy" }) {
           <a href="#clubs">For clubs</a>
           <a href="#download">Download</a>
           <a href="/privacy-policy">Privacy</a>
-          <span>Terms</span>
         </div>
       ) : (
         <div className="footer-links">
