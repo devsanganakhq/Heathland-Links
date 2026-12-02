@@ -49,8 +49,11 @@ export default function HomePage() {
           <div className="brand-orbit orbit-one"></div>
           <div className="brand-orbit orbit-two"></div>
           <img className="hero-mark" src="/heathland-links-monogram.png" alt="HL monogram" />
-          <div className="visual-note note-top"><span>01</span> Explore</div>
-          <div className="visual-note note-bottom"><span>03</span> Remember</div>
+          <div className="note-ring">
+            <div className="visual-note note-explore"><span>01</span> Explore</div>
+            <div className="visual-note note-play"><span>02</span> Play</div>
+            <div className="visual-note note-remember"><span>03</span> Remember</div>
+          </div>
         </div>
       </section>
 

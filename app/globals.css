@@ -479,6 +479,29 @@ h1 em {
   aspect-ratio:1;
   width:76%;
 }
+/* Tags sit on the outer ring, 120 degrees apart: Explore at 1 o'clock, Play at 5, Remember at 9 */
+.note-ring {
+  aspect-ratio:1;
+  pointer-events:none;
+  width:104%;
+  position:absolute;
+}
+.note-ring .visual-note {
+  white-space:nowrap;
+  transform:translate(-50%,-50%);
+}
+.note-explore {
+  top:6.7%;
+  left:75%;
+}
+.note-play {
+  top:93.3%;
+  left:75%;
+}
+.note-remember {
+  top:50%;
+  left:0;
+}
 .visual-note {
   border:1px solid var(--line);
   border-radius:6px;
@@ -496,14 +519,6 @@ h1 em {
   font-family:Georgia,serif;
   font-variant-numeric:tabular-nums;
   margin-right:12px;
-}
-.note-top {
-  top:20%;
-  right:-4%;
-}
-.note-bottom {
-  bottom:18%;
-  left:-3%;
 }
 .manifesto {
   background:var(--cream);
@@ -894,11 +909,9 @@ footer p {
   .hero-visual {
     min-height:370px;
   }
-  .note-top {
-    right:0;
-  }
-  .note-bottom {
-    left:0;
+  .note-remember {
+    top:93.3%;
+    left:25%;
   }
   .manifesto,.experience,.clubs {
     padding:80px 20px;
