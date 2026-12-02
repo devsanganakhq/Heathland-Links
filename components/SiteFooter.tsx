@@ -4,7 +4,7 @@ export default function SiteFooter({ page }: { page: "home" | "privacy" }) {
   return (
     <footer>
       <a className="footer-brand" href={home ? "#top" : "/"}>
-        <img src="/heathland-links-wordmark.png" alt="Heathland Links" />
+        <img src="/heathland-links-wordmark.webp" alt="Heathland Links" />
       </a>
       <p>Explore. Play. Remember.</p>
       {home ? (

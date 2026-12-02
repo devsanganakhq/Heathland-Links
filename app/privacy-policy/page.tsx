@@ -34,7 +34,7 @@ export default function PrivacyPolicyPage() {
     <main className="legal-page">
       <header className="legal-header">
         <a className="brand-lockup" href="/" aria-label="Heathland Links home">
-          <img src="/heathland-links-wordmark.png" alt="Heathland Links" />
+          <img src="/heathland-links-wordmark.webp" alt="Heathland Links" />
         </a>
         <a className="legal-home-link" href="/">Back to home <span>↗</span></a>
       </header>

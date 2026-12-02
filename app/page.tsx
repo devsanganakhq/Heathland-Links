@@ -16,7 +16,7 @@ export default function HomePage() {
     <main>
       <header className="site-header">
         <a className="brand-lockup" href="#top" aria-label="Heathland Links home">
-          <img src="/heathland-links-wordmark.png" alt="Heathland Links" />
+          <img src="/heathland-links-wordmark.webp" alt="Heathland Links" />
         </a>
         <nav aria-label="Main navigation">
           <a href="#experience">The app</a>
@@ -48,7 +48,7 @@ export default function HomePage() {
         <div className="hero-visual" aria-label="Heathland Links brand mark">
           <div className="brand-orbit orbit-one"></div>
           <div className="brand-orbit orbit-two"></div>
-          <img className="hero-mark" src="/heathland-links-monogram.png" alt="HL monogram" />
+          <img className="hero-mark" src="/heathland-links-monogram.webp" alt="HL monogram" />
           <div className="note-ring">
             <div className="visual-note note-explore"><span>01</span> Explore</div>
             <div className="visual-note note-play"><span>02</span> Play</div>
@@ -105,7 +105,7 @@ export default function HomePage() {
 
       <section className="journey" aria-label="Golf passport introduction">
         <div className="journey-art">
-          <img src="/heathland-links-logo.png" alt="Heathland Links — Explore, Play, Remember" />
+          <img src="/heathland-links-logo.webp" alt="Heathland Links — Explore, Play, Remember" />
         </div>
         <div className="journey-copy">
           <p className="section-label">Your golf passport</p>
@@ -142,7 +142,7 @@ export default function HomePage() {
       </section>
 
       <section className="download" id="download">
-        <img className="download-mark" src="/heathland-links-monogram.png" alt="" />
+        <img className="download-mark" src="/heathland-links-monogram.webp" alt="" />
         <p className="section-label">Available now</p>
         <h2>Your next round<br />starts here.</h2>
         <p>Download Heathland Links free, mark your first course played and start your golf passport today.</p>
