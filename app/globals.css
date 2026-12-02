@@ -1086,3 +1086,65 @@ footer small {
     gap:3px;
   }
 }
+
+/* ---- Added: "Inside the app" App Store gallery (not on the live site) ---- */
+.screens {
+  background:var(--forest-deep);
+  padding:110px 0 120px;
+  border-top:1px solid var(--line);
+}
+.screens-heading {
+  padding:0 clamp(24px,7vw,112px);
+  margin-bottom:56px;
+}
+.screens-heading h2 {
+  letter-spacing:-.045em;
+  margin:0;
+  font-size:clamp(42px,5vw,74px);
+  line-height:1.04;
+}
+.screens-rail {
+  display:flex;
+  gap:24px;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  scroll-padding-inline:clamp(24px,7vw,112px);
+  padding:0 clamp(24px,7vw,112px) 24px;
+  scrollbar-width:thin;
+  scrollbar-color:var(--line) transparent;
+}
+.screens-rail:focus-visible {
+  outline:2px solid var(--gold);
+  outline-offset:4px;
+}
+.screen-card {
+  flex:none;
+  margin:0;
+  scroll-snap-align:start;
+  border-radius:18px;
+  overflow:hidden;
+  border:1px solid var(--line);
+  background:var(--cream);
+}
+.screen-card img {
+  display:block;
+  height:560px;
+  width:auto;
+}
+@media (width<=680px) {
+  .screens {
+    padding:80px 0 90px;
+  }
+  .screens-heading {
+    margin-bottom:36px;
+  }
+  .screens-rail {
+    gap:14px;
+  }
+  .screen-card {
+    border-radius:14px;
+  }
+  .screen-card img {
+    height:440px;
+  }
+}

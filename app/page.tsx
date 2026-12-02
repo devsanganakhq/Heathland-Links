@@ -1,8 +1,10 @@
+import Image from "next/image";
 import SiteFooter from "@/components/SiteFooter";
 import {
   APP_STORE_URL,
   CLAIM_MAILTO,
   PLAY_STORE_URL,
+  appScreens,
   clubBenefits,
   features,
   heroProof,
@@ -73,6 +75,26 @@ export default function HomePage() {
               <h3>{feature.title}</h3>
               <p>{feature.text}</p>
             </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="screens" id="screens" aria-label="Heathland Links app screens">
+        <div className="screens-heading">
+          <p className="section-label">Inside the app</p>
+          <h2>See it on your phone.</h2>
+        </div>
+        <div className="screens-rail" tabIndex={0} aria-label="App Store screenshots, scroll sideways">
+          {appScreens.map((screen) => (
+            <figure className="screen-card" key={screen.src}>
+              <Image
+                src={screen.src}
+                width={screen.width}
+                height={screen.height}
+                alt={screen.alt}
+                sizes="(width <= 680px) 260px, 420px"
+              />
+            </figure>
           ))}
         </div>
       </section>

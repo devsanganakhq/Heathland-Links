@@ -30,6 +30,17 @@ export const features = [
   },
 ];
 
+// App Store images shown in the "In the app" gallery, in display order.
+// Files live in public/app-store. Width and height are the real pixel sizes.
+export const appScreens = [
+  { src: "/app-store/8.png", width: 2064, height: 2752, alt: "Your Golf. Your Journey. Create your account or sign in to start your digital Golf Passport." },
+  { src: "/app-store/3.png", width: 1284, height: 2778, alt: "Explore the Finest Golf Courses. Curated rankings, top-rated clubs and courses worldwide." },
+  { src: "/app-store/7.png", width: 2064, height: 2752, alt: "Bring Your Golf Feed to Life. Explore courses, mark rounds as played and connect with golfers." },
+  { src: "/app-store/4.png", width: 1284, height: 2778, alt: "Find Your Golf Community. Discover groups, request access and connect with golfers." },
+  { src: "/app-store/5.png", width: 2064, height: 2752, alt: "Your Golf Profile, Your Way. Share your Passport, manage memberships and control your privacy." },
+  { src: "/app-store/6.png", width: 2064, height: 2752, alt: "Welcome Back to Heathland Links. Sign in and continue building your digital Golf Passport." },
+];
+
 export const clubBenefits = [
   "Keep course, facility and visitor information accurate",
   "Add imagery, descriptions, events and special offers",
