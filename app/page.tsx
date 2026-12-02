@@ -29,11 +29,11 @@ export default function HomePage() {
           <p className="eyebrow"><span></span> Available now on iOS &amp; Android</p>
           <h1>Your world of golf.<br /><em>Remembered.</em></h1>
           <p className="hero-intro">
-            Discover courses, track every round and turn the places you play into a lasting record of your life in golf.
+            Every course you have played, every one still on your list and every ranking you are chasing, kept together in one golf passport.
           </p>
           <div className="hero-actions">
-            <a className="button button-gold" href="#download">Download the app</a>
-            <a className="text-link" href="#experience">Explore Heathland Links <span>↘</span></a>
+            <a className="button button-gold" href="#download">Download free</a>
+            <a className="text-link" href="#experience">See how it works <span>↘</span></a>
           </div>
           <dl className="hero-proof" aria-label="Heathland Links highlights">
             {heroProof.map((item) => (
@@ -59,7 +59,7 @@ export default function HomePage() {
           Golf is more than a score. It is the courses we travel to, the people we meet and the rounds we never forget.
         </blockquote>
         <p className="manifesto-copy">
-          Heathland Links brings all of it together—giving every golfer a place to discover, record and share their journey through the game.
+          Heathland Links keeps all of it in one place, so the courses, the company and the rounds stay with you long after the last putt drops.
         </p>
       </section>
 
@@ -82,7 +82,7 @@ export default function HomePage() {
       <section className="screens" id="screens" aria-label="Heathland Links app screens">
         <div className="screens-heading">
           <p className="section-label">Inside the app</p>
-          <h2>See it on your phone.</h2>
+          <h2>Your golf life,<br />in your pocket.</h2>
         </div>
         <div className="screens-rail" tabIndex={0} aria-label="App Store screenshots, scroll sideways">
           {appScreens.map((screen) => (
@@ -107,9 +107,9 @@ export default function HomePage() {
           <p className="section-label">Your golf passport</p>
           <h2>Every course tells part of your story.</h2>
           <p>
-            See your played courses, wish list and ranking progress together in one considered profile. Whether you are planning the next weekend away or remembering a favourite round, your golfing history travels with you.
+            Played courses, your wish list and your ranking progress live together in one profile you can share with friends. Planning the next weekend away or remembering a favourite round, it is all there when you want it.
           </p>
-          <a className="text-link dark-link" href="#download">Start your passport <span>→</span></a>
+          <a className="text-link dark-link" href="#download">Start your passport free <span>→</span></a>
         </div>
       </section>
 
@@ -118,7 +118,7 @@ export default function HomePage() {
           <p className="section-label">For golf clubs</p>
           <h2>Present your club at its very best.</h2>
           <p>
-            Claim your Heathland Links profile to manage how your club appears to an engaged community of golfers planning where to play next.
+            Golfers use Heathland Links to decide where to play next. Claim your club’s profile and make sure what they see is accurate, current and shows your course at its best.
           </p>
         </div>
         <div className="club-benefits">
@@ -130,10 +130,10 @@ export default function HomePage() {
           <div className="drone-callout">
             <span className="drone-kicker">Additional content service</span>
             <h3>Professional drone imagery</h3>
-            <p>We can also arrange aerial photography and video for your profile, website and wider marketing channels.</p>
+            <p>Show golfers the full shape of your course before they arrive. We can arrange aerial photography and video for your profile, website and marketing.</p>
           </div>
-          <a className="button button-outline" href={CLAIM_MAILTO}>Enquire about claiming your profile</a>
-          <p className="claim-note">Your email app will open with a ready-to-complete enquiry.</p>
+          <a className="button button-outline" href={CLAIM_MAILTO}>Claim your club’s profile</a>
+          <p className="claim-note">Opens your email with a short enquiry ready to fill in. No commitment.</p>
         </div>
       </section>
 
@@ -141,7 +141,7 @@ export default function HomePage() {
         <img className="download-mark" src="/heathland-links-monogram.png" alt="" />
         <p className="section-label">Available now</p>
         <h2>Your next round<br />starts here.</h2>
-        <p>Download Heathland Links, create your profile and begin your golf passport today.</p>
+        <p>Download Heathland Links free, mark your first course played and start your golf passport today.</p>
         <div className="store-buttons">
           <a href={APP_STORE_URL} target="_blank" rel="noreferrer" aria-label="Find Heathland Links on the Apple App Store">
             <small>Download on the</small>

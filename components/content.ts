@@ -6,27 +6,27 @@ export const APP_STORE_URL = "https://apps.apple.com/gb/search?term=heathland%20
 export const PLAY_STORE_URL = "https://play.google.com/store/search?q=Heathland%20Links&c=apps";
 
 export const heroProof = [
-  { title: "One map", text: "Courses played and wish list" },
-  { title: "Your passport", text: "A golfing life in one profile" },
-  { title: "Free to join", text: "Built for every golfer" },
+  { title: "One map", text: "Every course played and still to play" },
+  { title: "Your passport", text: "Your whole golfing life in one profile" },
+  { title: "Free to join", text: "Download and start in a minute" },
 ];
 
 export const features = [
   {
     title: "Explore every course",
-    text: "Discover golf courses through a beautifully mapped global directory, from renowned championship venues to the courses closest to home.",
+    text: "Search a mapped directory of courses worldwide, from Open Championship venues to the hidden gem down the road. See what is nearby and where you have already played, in one view.",
   },
   {
     title: "Build your golf passport",
-    text: "Mark courses as played, save the ones still on your list and watch your personal golfing story grow with every round.",
+    text: "One tap marks a course played or saves it for later. Round by round, your passport becomes the record of every course, trip and day worth remembering.",
   },
   {
     title: "Follow trusted rankings",
-    text: "Explore leading course collections and see how much of each list you have completed—all from one personal profile.",
+    text: "Take on curated lists like the Top 100 in Great Britain & Ireland. See how many you have ticked off, and exactly which ones are left to play.",
   },
   {
     title: "Join the community",
-    text: "Connect with golfers, share the courses that shaped your game and find inspiration for the next trip, match or adventure.",
+    text: "Follow friends, join groups built around the way you play and swap recommendations for the next trip, match or away day.",
   },
 ];
 
@@ -42,10 +42,10 @@ export const appScreens = [
 ];
 
 export const clubBenefits = [
-  "Keep course, facility and visitor information accurate",
-  "Add imagery, descriptions, events and special offers",
-  "Promote memberships, visitor golf and club updates",
-  "Display a verified profile that builds golfer confidence",
+  "Keep course details, facilities and visitor information accurate",
+  "Showcase your course with imagery, descriptions, events and offers",
+  "Promote memberships, visitor golf and club news to golfers planning a visit",
+  "Display a verified profile so golfers know the information comes from you",
 ];
 
 const claimSubject = "Golf Club Profile Claim Enquiry – [Golf Club Name]";
