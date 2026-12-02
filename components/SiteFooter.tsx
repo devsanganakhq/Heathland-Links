@@ -25,7 +25,7 @@ export default function SiteFooter({ page }: { page: "home" | "privacy" }) {
       <div className="footer-bottom">
         <small>© {new Date().getFullYear()} Heathland Links. All rights reserved.</small>
         <small className="footer-credit">
-          Crafted with <span role="img" aria-label="love">💚</span> @{" "}
+          Crafted @{" "}
           <a href="https://sanganakhq.com" target="_blank" rel="noopener">SanganakHQ</a>
         </small>
       </div>
