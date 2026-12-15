@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { APP_STORE_URL, PLAY_STORE_URL } from "@/components/content";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const title = "Heathland Links — Explore. Play. Remember.";
@@ -8,14 +9,14 @@ const description =
   "Discover golf courses, track every round, build your golf passport and share your journey through the game with Heathland Links.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://heathlandlinks.com"),
+  metadataBase: new URL(SITE_URL),
   title,
   description,
   alternates: { canonical: "/" },
   openGraph: {
     title,
     description: shareDescription,
-    url: "https://heathlandlinks.com",
+    url: SITE_URL,
     siteName: "Heathland Links",
     type: "website",
     images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Heathland Links — Explore, Play, Remember" }],
@@ -45,7 +46,7 @@ const appData = {
   description,
   operatingSystem: "iOS, Android",
   applicationCategory: "SportsApplication",
-  url: "https://heathlandlinks.com",
+  url: SITE_URL,
   installUrl: [APP_STORE_URL, PLAY_STORE_URL],
   offers: { "@type": "Offer", price: "0", priceCurrency: "GBP" },
   publisher: { "@type": "Organization", name: "Heathland Links Ltd" },
